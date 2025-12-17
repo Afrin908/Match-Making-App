@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background:#f3f4f6; margin:0; padding:0; }
+.container { max-width:1000px; margin:30px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
+header { display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; }
+nav a { margin-right:12px; text-decoration:none; color:#065f46; font-weight:600; }
+.btn { display:inline-block; padding:8px 12px; border-radius:6px; text-decoration:none; color:white; }
+.btn-green { background:#047857; }
+.btn-red { background:#dc2626; }
+form input, form select, form textarea { width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #d1d5db; }
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th, td { padding:10px; border-bottom:1px solid #e5e7eb; text-align:left; }
+.profile-card { border:1px solid #e5e7eb; padding:12px; border-radius:8px; display:flex; gap:12px; align-items:center; }
+.profile-card img { width:80px; height:80px; object-fit:cover; border-radius:8px; }
+.small { font-size:0.9em; color:#6b7280; }
